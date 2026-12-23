@@ -1,0 +1,5 @@
+[tools]
+pre-commit = "4.7.0"
+
+[task_config]
+includes = ["scripts"]
